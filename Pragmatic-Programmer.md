@@ -3,6 +3,7 @@
 [Chapter 2: A Pragmatic Approach](#chapter2)  
    
 <a name="chapter1"/>
+
 ## A Pragmatic Philosophy
 
 *  Cat ate my source code
@@ -39,6 +40,7 @@
     * Be a listener
 
 <a name="chapter2"/>
+
 ## A Pragmatic Approach
 
 * Evils of Duplication: As programmers we collect, organize, maintain and harness knowledge in different forms. Maintenance as most of us believe is not a discrete activity which start post production, it is an ongoing process whether we are in design or implementation phase. The moment our understanding of something changes, we correct the knowledge capsule embedded in application, in doing so, it is easy to duplicate knowledge which causes a maintenance nightmare. We should always have a single unambiguous, authoritative representation of information within a system aka DRY. Below are the reasons for duplication,
